@@ -1,0 +1,16 @@
+# Install in a separate environment. OpenCV contrib provides the cv2 module.
+# Install ultralytics==8.4.222 with --no-deps after installing this file.
+numpy==2.3.5
+opencv-contrib-python==4.14.0.94
+mediapipe==1.2.3
+sounddevice>=0.5,<1
+matplotlib>=3.3
+pillow>=7.1.2
+requests>=2.23
+torch>=1.8,!=2.4.0
+torchvision>=0.9
+psutil>=5.8
+polars>=0.20
+nvidia-ml-py>=12
+ultralytics-thop>=2.2.4
+ultralytics-platform>=0.1.102; python_version >= "3.11"

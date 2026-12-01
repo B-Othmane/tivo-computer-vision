@@ -1,0 +1,12 @@
+.venv/
+.venv-webcam/
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+resultats/
+modeles/
+parking.jpg
+*.pt
+*.task
+infractions_*.csv
