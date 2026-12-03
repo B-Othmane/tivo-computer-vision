@@ -6,6 +6,8 @@ A solo computer vision project by **Othmane Bouhddar** at ISGA. It combines a ca
 
 ![Synthetic parking demo with six free spaces marked in green](examples/parking-demo.png)
 
+Open the [coursework notebook](notebooks/mini_projet_tivo.ipynb) in Jupyter after installing the dependencies below. Its default cells use the bundled [synthetic parking image](examples/parking-input.png) and [stall coordinates](examples/demo_places.txt), then run the session simulation. The coursework image can be supplied as `parking.jpg` in the repository root if you have an authorized copy.
+
 ## Run the demos
 
 Tested with Python 3.13. From the repository root, create an environment and install the parking dependencies.

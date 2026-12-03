@@ -6,6 +6,8 @@ Projet individuel de vision par ordinateur réalisé par **Othmane Bouhddar** à
 
 ![Parking fictif avec six places libres repérées en vert](examples/parking-demo.png)
 
+Le [notebook du projet](notebooks/mini_projet_tivo.ipynb) s’ouvre dans Jupyter après l’installation des dépendances ci-dessous. Les cellules utilisent par défaut une [image de parking fictive](examples/parking-input.png) et les [coordonnées des places](examples/demo_places.txt), puis simulent une session. Si vous disposez d’une copie autorisée de la photo du sujet, placez-la à la racine du dépôt sous le nom `parking.jpg`.
+
 ## Lancer les démonstrations
 
 Les démonstrations ont été testées avec Python 3.13. Depuis la racine du dépôt, créez un environnement virtuel et installez les dépendances du pipeline de parking.
